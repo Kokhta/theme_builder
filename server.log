@@ -1,0 +1,4 @@
+[Fri Jun 19 04:20:27 2026] PHP 8.3.6 Development Server (http://localhost:8002) started
+[Fri Jun 19 04:20:29 2026] [::1]:55914 Accepted
+[Fri Jun 19 04:20:29 2026] [::1]:55914 [200]: POST /test_api.php
+[Fri Jun 19 04:20:29 2026] [::1]:55914 Closing
